@@ -1,0 +1,300 @@
+{
+ "Skull": {
+  "shuffle": {
+   "kept": 162598,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": true,
+   "ctr": 0.0,
+   "cbc": 0.0
+  },
+  "sort by position": {
+   "kept": 162598,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": true,
+   "ctr": 0.0012300274296116803,
+   "cbc": 0.7330963480485615
+  },
+  "delete 0.001%": {
+   "kept": 162596,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": false,
+   "ctr": 52.740534822504856,
+   "cbc": 63.773401559693966
+  },
+  "delete 10%": {
+   "kept": 146339,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": false,
+   "ctr": 0.004100069017828467,
+   "cbc": 43.3247459665571
+  },
+  "delete 50%": {
+   "kept": 81299,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": false,
+   "ctr": 0.0012300274296116803,
+   "cbc": 18.700107012386376
+  },
+  "delete 99%": {
+   "kept": 1626,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": false,
+   "ctr": 0.0,
+   "cbc": 0.3075030750307503
+  },
+  "crop to centre": {
+   "kept": 81299,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": false,
+   "ctr": 0.0,
+   "cbc": 13.773847156791597
+  }
+ },
+ "Guitar": {
+  "shuffle": {
+   "kept": 90854,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": true,
+   "ctr": 0.0,
+   "cbc": 0.001100667004204548
+  },
+  "sort by position": {
+   "kept": 90854,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": true,
+   "ctr": 0.0,
+   "cbc": 0.20142206176943228
+  },
+  "delete 0.001%": {
+   "kept": 90853,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": false,
+   "ctr": 43.34694506510517,
+   "cbc": 43.34694506510517
+  },
+  "delete 10%": {
+   "kept": 81769,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": false,
+   "ctr": 0.0012229573554770144,
+   "cbc": 43.06399735841211
+  },
+  "delete 50%": {
+   "kept": 45427,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": false,
+   "ctr": 0.0,
+   "cbc": 19.004116494595724
+  },
+  "delete 99%": {
+   "kept": 909,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": false,
+   "ctr": 0.0,
+   "cbc": 0.33003300330033003
+  },
+  "crop to centre": {
+   "kept": 45427,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": false,
+   "ctr": 0.0,
+   "cbc": 24.144231404230965
+  }
+ },
+ "Biker": {
+  "shuffle": {
+   "kept": 152789,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": true,
+   "ctr": 0.0013089947574759964,
+   "cbc": 0.0
+  },
+  "sort by position": {
+   "kept": 152789,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": true,
+   "ctr": 0.0,
+   "cbc": 0.7487450012762699
+  },
+  "delete 0.001%": {
+   "kept": 152787,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": false,
+   "ctr": 51.666044886017794,
+   "cbc": 59.15032038066066
+  },
+  "delete 10%": {
+   "kept": 137511,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": false,
+   "ctr": 0.007999360051195904,
+   "cbc": 42.85039015060613
+  },
+  "delete 50%": {
+   "kept": 76395,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": false,
+   "ctr": 0.0,
+   "cbc": 18.76039007788468
+  },
+  "delete 99%": {
+   "kept": 1528,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": false,
+   "ctr": 0.0,
+   "cbc": 0.2617801047120419
+  },
+  "crop to centre": {
+   "kept": 76394,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": false,
+   "ctr": 0.0,
+   "cbc": 36.24237505563264
+  }
+ },
+ "Lizard": {
+  "shuffle": {
+   "kept": 786233,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": true,
+   "ctr": 0.0,
+   "cbc": 0.0
+  },
+  "sort by position": {
+   "kept": 786233,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": true,
+   "ctr": 0.007631325573971075,
+   "cbc": 3.185824049613791
+  },
+  "delete 0.001%": {
+   "kept": 786225,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": false,
+   "ctr": 31.581417533148908,
+   "cbc": 43.708734776940446
+  },
+  "delete 10%": {
+   "kept": 707610,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": false,
+   "ctr": 0.00042396235214312966,
+   "cbc": 20.944446799790846
+  },
+  "delete 50%": {
+   "kept": 393117,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": false,
+   "ctr": 0.0005087543911863389,
+   "cbc": 7.804546737994032
+  },
+  "delete 99%": {
+   "kept": 7863,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": false,
+   "ctr": 0.0,
+   "cbc": 0.02543558438255119
+  },
+  "crop to centre": {
+   "kept": 393116,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": false,
+   "ctr": 0.0,
+   "cbc": 24.55738255375004
+  }
+ },
+ "Racoon": {
+  "shuffle": {
+   "kept": 932560,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": true,
+   "ctr": 0.0,
+   "cbc": 0.0
+  },
+  "sort by position": {
+   "kept": 932560,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": true,
+   "ctr": 0.0024663292442309343,
+   "cbc": 4.5569185896886
+  },
+  "delete 0.001%": {
+   "kept": 932551,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": false,
+   "ctr": 5.756468010864822,
+   "cbc": 59.522857194941615
+  },
+  "delete 10%": {
+   "kept": 839304,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": false,
+   "ctr": 0.0005957317015050566,
+   "cbc": 20.573356018796527
+  },
+  "delete 50%": {
+   "kept": 466280,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": false,
+   "ctr": 0.00021446341254182036,
+   "cbc": 7.705670412627606
+  },
+  "delete 99%": {
+   "kept": 9326,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": false,
+   "ctr": 0.0,
+   "cbc": 0.02144542140253056
+  },
+  "crop to centre": {
+   "kept": 466280,
+   "ours": 100.0,
+   "verified": 100.0,
+   "complete": false,
+   "ctr": 0.0,
+   "cbc": 17.08887363815733
+  }
+ },
+ "merge": {
+  "na": 90854,
+  "nb": 152789,
+  "acca": 90854,
+  "accb": 152789,
+  "both": 0,
+  "exact": true
+ }
+}

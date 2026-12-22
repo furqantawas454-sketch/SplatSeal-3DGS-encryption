@@ -1,0 +1,222 @@
+{
+ "Biker": {
+  "one bit flipped in every splat": {
+   "changed": 152789,
+   "rejected": 152789,
+   "false_reject": 0,
+   "complete": false
+  },
+  "one bit flipped in every tag": {
+   "changed": 152789,
+   "rejected": 152789,
+   "false_reject": 0,
+   "complete": false
+  },
+  "tags moved to other splats": {
+   "changed": 152789,
+   "rejected": 152789,
+   "false_reject": 0,
+   "complete": false
+  },
+  "base colour copied from another splat": {
+   "changed": 152789,
+   "rejected": 152789,
+   "false_reject": 0,
+   "complete": false
+  },
+  "splats from an older encryption (other nonce)": {
+   "changed": 152789,
+   "rejected": 152789,
+   "false_reject": 0,
+   "complete": false
+  },
+  "one splat deleted": {
+   "changed": 0,
+   "rejected": 0,
+   "false_reject": 0,
+   "complete": false
+  },
+  "one splat duplicated": {
+   "changed": 0,
+   "rejected": 0,
+   "false_reject": 0,
+   "complete": false
+  },
+  "count in header lowered and one splat deleted": {
+   "changed": 0,
+   "rejected": 0,
+   "false_reject": 0,
+   "complete": false
+  },
+  "trunc": {
+   "4": 62054,
+   "6": 15658,
+   "8": 3934,
+   "10": 962,
+   "12": 244,
+   "14": 62
+  },
+  "trials": 1000000,
+  "damage": {
+   "0.0001": {
+    "dropped": 0.008508465923593977,
+    "psnr": 73.79421997070312,
+    "ssim": 0.9999968409538269,
+    "psnr_nocheck": 36.716392517089844,
+    "ssim_nocheck": 0.9988360404968262
+   },
+   "0.001": {
+    "dropped": 0.10864656487050768,
+    "psnr": 63.5900993347168,
+    "ssim": 0.9999542236328125,
+    "psnr_nocheck": 26.550331115722656,
+    "ssim_nocheck": 0.9891675114631653
+   },
+   "0.01": {
+    "dropped": 0.9882910418943772,
+    "psnr": 51.26658248901367,
+    "ssim": 0.999243974685669,
+    "psnr_nocheck": 18.250442504882812,
+    "ssim_nocheck": 0.9565693736076355
+   },
+   "0.05": {
+    "dropped": 5.085444632794245,
+    "psnr": 43.260005950927734,
+    "ssim": 0.9953014850616455,
+    "psnr_nocheck": 14.82003402709961,
+    "ssim_nocheck": 0.9122477769851685
+   },
+   "0.1": {
+    "dropped": 9.987629999541852,
+    "psnr": 39.855045318603516,
+    "ssim": 0.9904413819313049,
+    "psnr_nocheck": 14.066414833068848,
+    "ssim_nocheck": 0.8852139115333557
+   },
+   "0.3": {
+    "dropped": 30.046011165725282,
+    "psnr": 32.69042205810547,
+    "ssim": 0.964178740978241,
+    "psnr_nocheck": 12.151126861572266,
+    "ssim_nocheck": 0.8131056427955627
+   },
+   "0.5": {
+    "dropped": 50.05006904947346,
+    "psnr": 27.8774471282959,
+    "ssim": 0.922427237033844,
+    "psnr_nocheck": 10.501091003417969,
+    "ssim_nocheck": 0.7384785413742065
+   }
+  }
+ },
+ "Lizard": {
+  "one bit flipped in every splat": {
+   "changed": 786233,
+   "rejected": 786233,
+   "false_reject": 0,
+   "complete": false
+  },
+  "one bit flipped in every tag": {
+   "changed": 786233,
+   "rejected": 786233,
+   "false_reject": 0,
+   "complete": false
+  },
+  "tags moved to other splats": {
+   "changed": 786233,
+   "rejected": 786233,
+   "false_reject": 0,
+   "complete": false
+  },
+  "base colour copied from another splat": {
+   "changed": 786233,
+   "rejected": 786233,
+   "false_reject": 0,
+   "complete": false
+  },
+  "splats from an older encryption (other nonce)": {
+   "changed": 786233,
+   "rejected": 786233,
+   "false_reject": 0,
+   "complete": false
+  },
+  "one splat deleted": {
+   "changed": 0,
+   "rejected": 0,
+   "false_reject": 0,
+   "complete": false
+  },
+  "one splat duplicated": {
+   "changed": 0,
+   "rejected": 0,
+   "false_reject": 0,
+   "complete": false
+  },
+  "count in header lowered and one splat deleted": {
+   "changed": 0,
+   "rejected": 0,
+   "false_reject": 0,
+   "complete": false
+  },
+  "trunc": {
+   "4": 62976,
+   "6": 15663,
+   "8": 3956,
+   "10": 1002,
+   "12": 263,
+   "14": 60
+  },
+  "trials": 1000000,
+  "damage": {
+   "0.0001": {
+    "dropped": 0.010047912005728582,
+    "psnr": 65.15463256835938,
+    "ssim": 0.9999424815177917,
+    "psnr_nocheck": 15.549192428588867,
+    "ssim_nocheck": 0.7805207967758179
+   },
+   "0.001": {
+    "dropped": 0.09386530455984422,
+    "psnr": 57.681827545166016,
+    "ssim": 0.9998775124549866,
+    "psnr_nocheck": 13.82796859741211,
+    "ssim_nocheck": 0.5553948879241943
+   },
+   "0.01": {
+    "dropped": 0.9960151761627913,
+    "psnr": 47.35186004638672,
+    "ssim": 0.9984060525894165,
+    "psnr_nocheck": 12.578041076660156,
+    "ssim_nocheck": 0.4001087248325348
+   },
+   "0.05": {
+    "dropped": 4.942428007982366,
+    "psnr": 40.46586608886719,
+    "ssim": 0.9921534061431885,
+    "psnr_nocheck": 12.609577178955078,
+    "ssim_nocheck": 0.3992721736431122
+   },
+   "0.1": {
+    "dropped": 9.994492726710783,
+    "psnr": 36.855140686035156,
+    "ssim": 0.9831441640853882,
+    "psnr_nocheck": 12.641481399536133,
+    "ssim_nocheck": 0.3997942805290222
+   },
+   "0.3": {
+    "dropped": 30.051015411461997,
+    "psnr": 29.900012969970703,
+    "ssim": 0.9274399280548096,
+    "psnr_nocheck": 12.189485549926758,
+    "ssim_nocheck": 0.39223188161849976
+   },
+   "0.5": {
+    "dropped": 49.942828652575,
+    "psnr": 25.058616638183594,
+    "ssim": 0.8275271654129028,
+    "psnr_nocheck": 12.60930347442627,
+    "ssim_nocheck": 0.40094372630119324
+   }
+  }
+ }
+}

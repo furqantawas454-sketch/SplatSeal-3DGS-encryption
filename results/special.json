@@ -1,0 +1,34 @@
+{
+ "Grid, all else constant": {
+  "n": 125000,
+  "ent_plain": 0.6568824427096385,
+  "ent": 7.998523102010068,
+  "passed": 13,
+  "distinct": 125000,
+  "exact": true
+ },
+ "Black scene": {
+  "n": 125000,
+  "ent_plain": 0.6568824427096385,
+  "ent": 7.9985706858501455,
+  "passed": 12,
+  "distinct": 125000,
+  "exact": true
+ },
+ "Random values": {
+  "n": 125000,
+  "ent_plain": 3.0121334352865072,
+  "ent": 7.998540052199723,
+  "passed": 12,
+  "distinct": 125000,
+  "exact": true
+ },
+ "Identical splats": {
+  "n": 125000,
+  "ent_plain": 0.0,
+  "ent": 0.0,
+  "passed": 0,
+  "distinct": 1,
+  "exact": true
+ }
+}

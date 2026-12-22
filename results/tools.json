@@ -1,0 +1,347 @@
+{
+ "Skull": {
+  "size_plain": 11057080,
+  "size_enc": 11057333,
+  "plyfile": 162598,
+  "file_roundtrip": true,
+  "same_columns": {
+   "v2": [],
+   "v3": [
+    "opacity"
+   ]
+  },
+  "v2 copy": {
+   "kept": 162598,
+   "accepted": 162598,
+   "exact": 162598,
+   "complete": true,
+   "header_kept": false
+  },
+  "v2 morton": {
+   "kept": 162598,
+   "accepted": 162598,
+   "exact": 162598,
+   "complete": true,
+   "header_kept": false
+  },
+  "v2 filter-nan": {
+   "kept": 162598,
+   "accepted": 162598,
+   "exact": 162598,
+   "complete": true,
+   "header_kept": false
+  },
+  "v2 box": {
+   "kept": 81459,
+   "accepted": 81459,
+   "exact": 81459,
+   "complete": false,
+   "header_kept": false
+  },
+  "v3 copy": {
+   "kept": 162598,
+   "accepted": 2845,
+   "exact": 2845,
+   "complete": false,
+   "header_kept": true
+  },
+  "v3 morton": {
+   "kept": 162598,
+   "accepted": 2845,
+   "exact": 2845,
+   "complete": false,
+   "header_kept": true
+  },
+  "v3 filter-nan": {
+   "kept": 162598,
+   "accepted": 2845,
+   "exact": 2845,
+   "complete": false,
+   "header_kept": true
+  },
+  "v3 box": {
+   "kept": 81459,
+   "accepted": 1421,
+   "exact": 1421,
+   "complete": false,
+   "header_kept": true
+  },
+  "raw_after_filter_nan": 153939
+ },
+ "Guitar": {
+  "size_plain": 6178487,
+  "size_enc": 6178739,
+  "plyfile": 90854,
+  "file_roundtrip": true,
+  "same_columns": {
+   "v2": [],
+   "v3": [
+    "opacity"
+   ]
+  },
+  "v2 copy": {
+   "kept": 90854,
+   "accepted": 90854,
+   "exact": 90854,
+   "complete": true,
+   "header_kept": false
+  },
+  "v2 morton": {
+   "kept": 90854,
+   "accepted": 90854,
+   "exact": 90854,
+   "complete": true,
+   "header_kept": false
+  },
+  "v2 filter-nan": {
+   "kept": 90854,
+   "accepted": 90854,
+   "exact": 90854,
+   "complete": true,
+   "header_kept": false
+  },
+  "v2 box": {
+   "kept": 45309,
+   "accepted": 45309,
+   "exact": 45309,
+   "complete": false,
+   "header_kept": false
+  },
+  "v3 copy": {
+   "kept": 90854,
+   "accepted": 1486,
+   "exact": 1486,
+   "complete": false,
+   "header_kept": true
+  },
+  "v3 morton": {
+   "kept": 90854,
+   "accepted": 1486,
+   "exact": 1486,
+   "complete": false,
+   "header_kept": true
+  },
+  "v3 filter-nan": {
+   "kept": 90854,
+   "accepted": 1486,
+   "exact": 1486,
+   "complete": false,
+   "header_kept": true
+  },
+  "v3 box": {
+   "kept": 45309,
+   "accepted": 735,
+   "exact": 735,
+   "complete": false,
+   "header_kept": true
+  },
+  "raw_after_filter_nan": 86028
+ },
+ "Biker": {
+  "size_plain": 10390068,
+  "size_enc": 10390321,
+  "plyfile": 152789,
+  "file_roundtrip": true,
+  "same_columns": {
+   "v2": [],
+   "v3": [
+    "opacity"
+   ]
+  },
+  "v2 copy": {
+   "kept": 152789,
+   "accepted": 152789,
+   "exact": 152789,
+   "complete": true,
+   "header_kept": false
+  },
+  "v2 morton": {
+   "kept": 152789,
+   "accepted": 152789,
+   "exact": 152789,
+   "complete": true,
+   "header_kept": false
+  },
+  "v2 filter-nan": {
+   "kept": 152789,
+   "accepted": 152789,
+   "exact": 152789,
+   "complete": true,
+   "header_kept": false
+  },
+  "v2 box": {
+   "kept": 76681,
+   "accepted": 76681,
+   "exact": 76681,
+   "complete": false,
+   "header_kept": false
+  },
+  "v3 copy": {
+   "kept": 152789,
+   "accepted": 2522,
+   "exact": 2522,
+   "complete": false,
+   "header_kept": true
+  },
+  "v3 morton": {
+   "kept": 152789,
+   "accepted": 2522,
+   "exact": 2522,
+   "complete": false,
+   "header_kept": true
+  },
+  "v3 filter-nan": {
+   "kept": 152789,
+   "accepted": 2522,
+   "exact": 2522,
+   "complete": false,
+   "header_kept": true
+  },
+  "v3 box": {
+   "kept": 76681,
+   "accepted": 1261,
+   "exact": 1261,
+   "complete": false,
+   "header_kept": true
+  },
+  "raw_after_filter_nan": 144634
+ },
+ "Lizard": {
+  "size_plain": 194987315,
+  "size_enc": 194987594,
+  "plyfile": 786233,
+  "file_roundtrip": true,
+  "same_columns": {
+   "v2": [],
+   "v3": [
+    "opacity"
+   ]
+  },
+  "v2 copy": {
+   "kept": 786233,
+   "accepted": 786233,
+   "exact": 786233,
+   "complete": true,
+   "header_kept": false
+  },
+  "v2 morton": {
+   "kept": 786233,
+   "accepted": 786233,
+   "exact": 786233,
+   "complete": true,
+   "header_kept": false
+  },
+  "v2 filter-nan": {
+   "kept": 786233,
+   "accepted": 786233,
+   "exact": 786233,
+   "complete": true,
+   "header_kept": false
+  },
+  "v2 box": {
+   "kept": 393468,
+   "accepted": 393468,
+   "exact": 393468,
+   "complete": false,
+   "header_kept": false
+  },
+  "v3 copy": {
+   "kept": 786233,
+   "accepted": 12634,
+   "exact": 12634,
+   "complete": false,
+   "header_kept": true
+  },
+  "v3 morton": {
+   "kept": 786233,
+   "accepted": 12634,
+   "exact": 12634,
+   "complete": false,
+   "header_kept": true
+  },
+  "v3 filter-nan": {
+   "kept": 786233,
+   "accepted": 12634,
+   "exact": 12634,
+   "complete": false,
+   "header_kept": true
+  },
+  "v3 box": {
+   "kept": 393468,
+   "accepted": 6269,
+   "exact": 6269,
+   "complete": false,
+   "header_kept": true
+  },
+  "raw_after_filter_nan": 624039
+ },
+ "Racoon": {
+  "size_plain": 231276411,
+  "size_enc": 231276690,
+  "plyfile": 932560,
+  "file_roundtrip": true,
+  "same_columns": {
+   "v2": [],
+   "v3": [
+    "opacity"
+   ]
+  },
+  "v2 copy": {
+   "kept": 932560,
+   "accepted": 932560,
+   "exact": 932560,
+   "complete": true,
+   "header_kept": false
+  },
+  "v2 morton": {
+   "kept": 932560,
+   "accepted": 932560,
+   "exact": 932560,
+   "complete": true,
+   "header_kept": false
+  },
+  "v2 filter-nan": {
+   "kept": 932560,
+   "accepted": 932560,
+   "exact": 932560,
+   "complete": true,
+   "header_kept": false
+  },
+  "v2 box": {
+   "kept": 465976,
+   "accepted": 465976,
+   "exact": 465976,
+   "complete": false,
+   "header_kept": false
+  },
+  "v3 copy": {
+   "kept": 932560,
+   "accepted": 16284,
+   "exact": 16284,
+   "complete": false,
+   "header_kept": true
+  },
+  "v3 morton": {
+   "kept": 932560,
+   "accepted": 16284,
+   "exact": 16284,
+   "complete": false,
+   "header_kept": true
+  },
+  "v3 filter-nan": {
+   "kept": 932560,
+   "accepted": 16284,
+   "exact": 16284,
+   "complete": false,
+   "header_kept": true
+  },
+  "v3 box": {
+   "kept": 465976,
+   "accepted": 8118,
+   "exact": 8118,
+   "complete": false,
+   "header_kept": true
+  },
+  "raw_after_filter_nan": 740120
+ }
+}
